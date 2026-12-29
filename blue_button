@@ -1,6 +1,6 @@
 /*
  * ============================================================================
- * BLUE-BUTTON NEXT 2.12.4 — UNIVERSAL SOURCE AGGREGATOR FOR LAMPA
+ * Smart_Setup TV 2.12.4 — UNIVERSAL SOURCE AGGREGATOR FOR LAMPA
  * ============================================================================
  * Strict ES5 single-file bundle (47 modules). The src/ tree is not in this repository:
  * modules are replaced in place with tools/build.js (see CHANGELOG.md).
@@ -18,7 +18,7 @@
 
 // ==================== MODULE: src/core/config.js ====================
 /*
- * BLUE-BUTTON NEXT 2.6.0 — Core Configuration
+ * Smart_Setup TV 2.6.0 — Core Configuration
  * Strict ES5 module. Zero external plugin dependencies.
  *
  * 2.5.0: per-source time budgets raised (Lampac servers need far more than 7-11 s to answer
@@ -31,7 +31,7 @@
 
   BB.VERSION = '2.12.4';
   BB.EDITION = 'FULL';
-  BB.RELEASE_LABEL = 'BLUE-BUTTON NEXT 2.12.4';
+  BB.RELEASE_LABEL = 'Smart_Setup TV 2.12.4';
   // IDs stay unchanged so saved settings, enabled-source maps and tokens survive the upgrade.
   BB.PLUGIN_ID = 'blue_button_next_v2_full';
   BB.COMPONENT_ID = 'blue_button_next_v2_aggregator';
@@ -201,7 +201,7 @@
 // ==================== MODULE: src/core/utils.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Core Utilities, Sanitizers & Stream Decoders
+ * Smart_Setup TV v8.1.0 — Core Utilities, Sanitizers & Stream Decoders
  * Strict ES5. Includes PlayerJS (#2), HDrezka trash-base64, Lampac relayLink.fv decoders,
  * strict playable URL validator, secret redaction, strict movie/series detection, and title scoring.
  */
@@ -616,7 +616,7 @@
 // ==================== MODULE: src/core/smart_meta.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.1.2 FULL — Unified Quality, Season & Episode Normalizers + Smart 4K Metadata
+ * Smart_Setup TV 2.1.2 FULL — Unified Quality, Season & Episode Normalizers + Smart 4K Metadata
  * Strict ES5.
  *   - normalizeQuality(raw): single canonical quality detector & bucketizer.
  *   - normalizeSeasonNumber(rawSeason, fallbackText): canonical positive integer season parser
@@ -849,7 +849,7 @@
 // ==================== MODULE: src/core/storage.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.0.0 — Storage & EventBus
+ * Smart_Setup TV v8.0.0 — Storage & EventBus
  * Strict ES5. Safe wrapper around Lampa.Storage with memory fallback.
  */
 (function (root) {
@@ -945,7 +945,7 @@
 // ==================== MODULE: src/core/i18n.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.6.2 — Full Bilingual i18n (Russian / Ukrainian) & Token Masking
+ * Smart_Setup TV 2.6.2 — Full Bilingual i18n (Russian / Ukrainian) & Token Masking
  * Strict ES5. Includes Hybrid Source Management, Installed Plugins Catalog & Manual Source strings.
  */
 (function (root) {
@@ -1001,7 +1001,7 @@
       launching: 'Запуск',
       play_error: 'Ошибка воспроизведения',
       cache_cleared: 'Кэш поиска очищен',
-      settings_title: 'Настройки BLUE-BUTTON',
+      settings_title: 'Настройки Smart_Setup TV',
       sec_lang: 'Язык интерфейса',
       sec_network: 'Сеть и прокси',
       sec_info: 'Информация',
@@ -1017,7 +1017,7 @@
       btn_auth_remove: 'Удалить токен',
       manual_sources_title: 'Добавленные вручную источники',
       installed_catalog_title: 'Каталог установленных плагинов Lampa',
-      builtin_catalog_title: 'Встроенные источники BLUE-BUTTON NEXT',
+      builtin_catalog_title: 'Встроенные источники Smart_Setup TV',
       lang_ru: 'Русский',
       lang_uk: 'Українська',
       proxy_mode_label: 'Режим прокси',
@@ -1037,7 +1037,7 @@
       info_version: 'Версия',
       info_adapters: 'Активные адаптеры',
       info_status: 'Статус сети',
-      info_about: 'Разработка: ANDRPROD • BLUE-BUTTON NEXT — агрегатор онлайн-источников для Lampa.',
+      info_about: 'Разработка: ANDRPROD • Smart_Setup TV — агрегатор онлайн-источников для Lampa.',
       plugins_title: 'Управление источниками и плагинами',
       plugins_empty: 'Сторонние плагины через API Lampa не обнаружены.',
       btn_check: 'Проверить',
@@ -1061,10 +1061,10 @@
       compat_CHECKING: 'Проверяется',
       btn_show_now: 'Показать найденное',
       note_partial: 'Источников с неполной выдачей (лимит времени): {n}. Нажмите «Повторить» для новой полной проверки.',
-      note_desktop_cors: 'Lampa Desktop: {n} источн. заблокированы CORS. В настройках приложения отключите «Web Security» или задайте CORS-прокси в BLUE-BUTTON NEXT.',
+      note_desktop_cors: 'Lampa Desktop: {n} источн. заблокированы CORS. В настройках приложения отключите «Web Security» или задайте CORS-прокси в Smart_Setup TV.',
       st_PARTIAL: 'Частично',
       st_SKIPPED: 'не участвует',
-      note_mode_installed: 'Режим «Установленные плагины Lampa»: ищут только источники, найденные в ваших установленных плагинах ({n}). Встроенные источники BLUE-BUTTON NEXT выключены этим режимом — для полного поиска выберите «Все источники вместе» в Настройках.',
+      note_mode_installed: 'Режим «Установленные плагины Lampa»: ищут только источники, найденные в ваших установленных плагинах ({n}). Встроенные источники Smart_Setup TV выключены этим режимом — для полного поиска выберите «Все источники вместе» в Настройках.',
       note_mode_builtin: 'Режим «Встроенные источники»: ваши установленные плагины Lampa в поиске не участвуют.',
       st_SUCCESS: 'OK',
       st_EMPTY: '0',
@@ -1126,7 +1126,7 @@
       launching: 'Запуск',
       play_error: 'Помилка відтворення',
       cache_cleared: 'Кеш пошуку очищено',
-      settings_title: 'Налаштування BLUE-BUTTON',
+      settings_title: 'Налаштування Smart_Setup TV',
       sec_lang: 'Мова інтерфейсу',
       sec_network: 'Мережа та проксі',
       sec_info: 'Інформація',
@@ -1142,7 +1142,7 @@
       btn_auth_remove: 'Видалити токен',
       manual_sources_title: 'Додані вручну джерела',
       installed_catalog_title: 'Каталог встановлених плагінів Lampa',
-      builtin_catalog_title: 'Вбудовані джерела BLUE-BUTTON NEXT',
+      builtin_catalog_title: 'Вбудовані джерела Smart_Setup TV',
       lang_ru: 'Русский',
       lang_uk: 'Українська',
       proxy_mode_label: 'Режим проксі',
@@ -1162,7 +1162,7 @@
       info_version: 'Версія',
       info_adapters: 'Активні адаптери',
       info_status: 'Статус мережі',
-      info_about: 'Розробка: ANDRPROD • BLUE-BUTTON NEXT — агрегатор онлайн-джерел для Lampa.',
+      info_about: 'Розробка: ANDRPROD • Smart_Setup TV — агрегатор онлайн-джерел для Lampa.',
       plugins_title: 'Керування джерелами та плагінами',
       plugins_empty: 'Сторонні плагіни через API Lampa не виявлено.',
       btn_check: 'Перевірити',
@@ -1186,10 +1186,10 @@
       compat_CHECKING: 'Перевіряється',
       btn_show_now: 'Показати знайдене',
       note_partial: 'Джерел із неповною видачею (ліміт часу): {n}. Натисніть «Повторити» для нової повної перевірки.',
-      note_desktop_cors: 'Lampa Desktop: {n} джерел заблоковано CORS. У налаштуваннях застосунку вимкніть «Web Security» або задайте CORS-проксі в BLUE-BUTTON NEXT.',
+      note_desktop_cors: 'Lampa Desktop: {n} джерел заблоковано CORS. У налаштуваннях застосунку вимкніть «Web Security» або задайте CORS-проксі в Smart_Setup TV.',
       st_PARTIAL: 'Частково',
       st_SKIPPED: 'не бере участі',
-      note_mode_installed: 'Режим «Встановлені плагіни Lampa»: шукають лише джерела зі встановлених плагінів ({n}). Вбудовані джерела BLUE-BUTTON NEXT вимкнені цим режимом — для повного пошуку оберіть «Усі джерела разом» у Налаштуваннях.',
+      note_mode_installed: 'Режим «Встановлені плагіни Lampa»: шукають лише джерела зі встановлених плагінів ({n}). Вбудовані джерела Smart_Setup TV вимкнені цим режимом — для повного пошуку оберіть «Усі джерела разом» у Налаштуваннях.',
       note_mode_builtin: 'Режим «Вбудовані джерела»: ваші встановлені плагіни Lampa в пошуку не беруть участі.',
       st_SUCCESS: 'OK',
       st_EMPTY: '0',
@@ -1251,7 +1251,7 @@
 // ==================== MODULE: src/core/cache_manager.js ====================
 
 /*
- * BLUE-BUTTON NEXT v9.0.0 — Persistent Search Cache Manager
+ * Smart_Setup TV v9.0.0 — Persistent Search Cache Manager
  * Strict ES5. Caches verified search results in Lampa.Storage keyed by:
  *   TMDB ID + mediaType (movie/tv) + season + episode (fallback: normalized title + year).
  * Enforces explicit TTL (default 20 min) so temporary video links are never treated as permanent.
@@ -1397,7 +1397,7 @@
 // ==================== MODULE: src/core/http_client.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Unified Diagnostic HTTP Client
+ * Smart_Setup TV v8.1.0 — Unified Diagnostic HTTP Client
  * Strict ES5. Primary transport: Lampa.Reguest.silent (matching real Lampa plugins),
  * with child CancelToken aborting, late-response suppression, secret redaction,
  * and rich per-request diagnostics (URL, transport, status, duration, CORS, snippet, parseError).
@@ -1946,7 +1946,7 @@
 
 // ==================== MODULE: src/core/lampac_client.js ====================
 /*
- * BLUE-BUTTON NEXT 2.5.0 — Lampac Protocol Client (complete crawl, partial-safe)
+ * Smart_Setup TV 2.5.0 — Lampac Protocol Client (complete crawl, partial-safe)
  * Strict ES5.
  *
  * Why the result count was unstable in 2.4.0 (e.g. "Odyssey": 102 vs 151 variants):
@@ -2693,7 +2693,7 @@
 // ==================== MODULE: src/engine/adapter_api.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.3.0 FULL — Unified 8-Method Adapter Contract & Per-Source Local Auth Store
+ * Smart_Setup TV 2.3.0 FULL — Unified 8-Method Adapter Contract & Per-Source Local Auth Store
  * Strict ES5.
  * Internal adapter contract:
  *   initialize(), searchMovie(), searchSeries(), getSeasons(), getEpisodes(),
@@ -2994,7 +2994,7 @@
 // ==================== MODULE: src/engine/result_normalizer.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.1.3 FULL — Result Normalizer (Strict Quality, Season, Episode & EpisodeTitle Normalization)
+ * Smart_Setup TV 2.1.3 FULL — Result Normalizer (Strict Quality, Season, Episode & EpisodeTitle Normalization)
  * Strict ES5. Enforces unified result schema, strips Lumio VIP / Premium promo entries,
  * normalizes quality ONLY from explicit quality metadata (never from filename/URL or series title),
  * preserves per-source episodeTitle, and preserves movie type.
@@ -3193,7 +3193,7 @@
 // ==================== MODULE: src/engine/deduplication.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.0.0 — Deduplication Engine
+ * Smart_Setup TV v8.0.0 — Deduplication Engine
  * Strict ES5. Removes duplicate stream entries while merging complementary qualities and subtitles.
  */
 (function (root) {
@@ -3283,7 +3283,7 @@
 // ==================== MODULE: src/engine/quality_sorter.js ====================
 
 /*
- * BLUE-BUTTON NEXT v9.0.0 — Smart 4K & Quality Sorter
+ * Smart_Setup TV v9.0.0 — Smart 4K & Quality Sorter
  * Strict ES5. Sorts by:
  *   1. Verified direct playable stream > deferred resolver
  *   2. Explicit verified quality rank (2160p/4K > 1440p > 1080p > 720p > 480p > 360p > Unknown)
@@ -3390,11 +3390,11 @@
 // ==================== MODULE: src/engine/source_manager.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.2.0 FULL — Hybrid Source Adapter Registry & Manager
+ * Smart_Setup TV 2.2.0 FULL — Hybrid Source Adapter Registry & Manager
  * Strict ES5.
  * Supports 3 Source Modes (default: 'hybrid'):
  *   - 'installed': compatible installed Lampa plugins + manually added adapters
- *   - 'builtin': built-in BLUE-BUTTON NEXT adapters
+ *   - 'builtin': built-in Smart_Setup TV adapters
  *   - 'hybrid': both built-in and installed/manual adapters simultaneously
  * Prevents duplicate registration and wraps all adapters in unified BB.AdapterAPI.
  */
@@ -3535,7 +3535,7 @@
 // ==================== MODULE: src/engine/series_logic_engine.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.2.1 FULL — Series Logic Engine
+ * Smart_Setup TV 2.2.1 FULL — Series Logic Engine
  * Strict ES5.
  * Implements the deterministic 8-stage pipeline for TV series:
  *   1. Series identification & metadata validation (TMDB/IMDb/KP IDs, title, originalTitle, year)
@@ -3862,7 +3862,7 @@
 // ==================== MODULE: src/engine/search_engine.js ====================
 
 /*
- * BLUE-BUTTON NEXT v9.0.0 — Smart Search Engine (Parallel + 4K Priority + Per-Source Timeouts + Cache)
+ * Smart_Setup TV v9.0.0 — Smart Search Engine (Parallel + 4K Priority + Per-Source Timeouts + Cache)
  * Strict ES5.
  * Improvements in v9.0.0:
  *  - Individual per-source timeouts (BB.SOURCE_TIMEOUTS) instead of one-size-fits-all.
@@ -3981,7 +3981,7 @@
     var sessionId = (query.isSerial && BB.SeriesLogicEngine) ? BB.SeriesLogicEngine.nextSessionId() : ('bb_' + Date.now() + '_' + (++sessionSeq));
     var launchedInSession = {};
     // 2.10.0 (for magic_button.js): only 'net' = without the hidden windows of installed plugins, 'plugins' = only them.
-    // Such a part never replaces the full search of the BLUE-BUTTON screen and is never cached as if complete.
+    // Such a part never replaces the full search of the Smart_Setup TV screen and is never cached as if complete.
     // 2.12.3: opts.part { name, test(adapter) } = only a part of them; opts.keepWindows = the hidden windows
     // of the other part stay open.
     var only = opts.only || '';
@@ -4398,7 +4398,7 @@
 // ==================== MODULE: src/engine/player_manager.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Lampa Player Manager (Stage 5 & Stage 6 Diagnostics)
+ * Smart_Setup TV v8.1.0 — Lampa Player Manager (Stage 5 & Stage 6 Diagnostics)
  * Strict ES5. Resolves deferred stream URLs when needed, verifies stream validity,
  * records Stage 6 player handoff diagnostics, and launches Lampa.Player.play / playlist.
  */
@@ -4701,7 +4701,7 @@
 // ==================== MODULE: src/adapters/lumio.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Lumio Free (All 12 Free Providers with Per-Provider Diagnostics)
+ * Smart_Setup TV v8.1.0 — Adapter: Lumio Free (All 12 Free Providers with Per-Provider Diagnostics)
  * Derived from public Lampac API in beta.mitsu.tv/plugins/lumio.js (NEXUS_HOST = https://beta.mitsu.tv/api).
  * Stripped of VIP telemetry, Telegram viewing history, and paid VIP resolvers.
  * Strict ES5.
@@ -4753,7 +4753,7 @@
 // ==================== MODULE: src/adapters/onlinemod_rezka.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Online_Mod HDrezka (Standalone Direct HTML + AJAX)
+ * Smart_Setup TV v8.1.0 — Adapter: Online_Mod HDrezka (Standalone Direct HTML + AJAX)
  * Fixes in v8.1.0:
  *  - Preserves exact underlying HTTP/CORS/timeout error instead of hiding behind generic all_hosts_failed.
  *  - Supports GET search + POST /index.php?do=search fallback + originalTitle fallback.
@@ -5133,7 +5133,7 @@
 // ==================== MODULE: src/adapters/onlinemod_collaps.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Online_Mod Collaps (HLS/DASH Direct Embed Parser)
+ * Smart_Setup TV v8.1.0 — Adapter: Online_Mod Collaps (HLS/DASH Direct Embed Parser)
  * Fixes in v8.1.0:
  *  - Tries IMDb ID and falls back to Kinopoisk ID if IMDb returns empty or 404.
  *  - Preserves exact underlying HTTP/CORS/parse error instead of generic all_hosts_failed.
@@ -5402,7 +5402,7 @@
 // ==================== MODULE: src/adapters/onlinemod_cdnvideohub.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Online_Mod CDNVideoHub (Public JSON API)
+ * Smart_Setup TV v8.1.0 — Adapter: Online_Mod CDNVideoHub (Public JSON API)
  * Fixes in v8.1.0:
  *  - Bounded sub-timeouts + soft-deadline partial flush (never exceeds 12000ms timeout when 1 vkId hangs).
  *  - Strict movie vs series preservation and episode filtering.
@@ -5588,7 +5588,7 @@
 // ==================== MODULE: src/adapters/onlinemod_anilibria.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Online_Mod AniLibria v1 API (Public JSON)
+ * Smart_Setup TV v8.1.0 — Adapter: Online_Mod AniLibria v1 API (Public JSON)
  * Fixes in v8.1.0:
  *  - Mirror failover (api.anilibria.app + api.aniliberty.top).
  *  - RU + originalTitle search fallback, strict episode filtering, 6-stage diagnostics.
@@ -5767,7 +5767,7 @@
 // ==================== MODULE: src/adapters/fx_filmix.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: FX / Filmix API v2 (Standalone)
+ * Smart_Setup TV v8.1.0 — Adapter: FX / Filmix API v2 (Standalone)
  * Derived from protocol in lampaplugins/fx.js and nb557/online_mod (filmix).
  * Fixes in v8.1.0:
  *  - HTTPS-first mirrors (fixes Mixed Content block in HTTPS Lampa) + HTTP fallback on HTTP pages.
@@ -6071,7 +6071,7 @@
 // ==================== MODULE: src/adapters/uafresh.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter Pack: UAFresh Standalone Engine (7 UA Sites)
+ * Smart_Setup TV v8.1.0 — Adapter Pack: UAFresh Standalone Engine (7 UA Sites)
  * Completely standalone ES5 DLE search (GET + POST fallback) + iframe Ashdi/Tortuga/Zetvideo/HDVB + PlayerJS (#2) parser.
  * Fixes in v8.1.0:
  *  - Uses Lampa.Reguest.silent without forced preflight headers on GET.
@@ -6444,7 +6444,7 @@
 // ==================== MODULE: src/adapters/smotret24.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Smotret24 (Clean Lampac Protocol)
+ * Smart_Setup TV v8.1.0 — Adapter: Smotret24 (Clean Lampac Protocol)
  * Fixes: HTTPS-first ordering on HTTPS Lampa, full media params & method=link support via LampacClient.
  * Strict ES5.
  */
@@ -6483,7 +6483,7 @@
 // ==================== MODULE: src/adapters/z01.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Z01 (Multi-Server Lampac Pool)
+ * Smart_Setup TV v8.1.0 — Adapter: Z01 (Multi-Server Lampac Pool)
  * Fixes: HTTPS-first servers (prevents Mixed Content on HTTPS Lampa), bounded probe timeouts,
  * full media params & method=link support via LampacClient.
  * Strict ES5.
@@ -6544,7 +6544,7 @@
 // ==================== MODULE: src/adapters/wtch.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: WTCH (Clean Lampac Protocol)
+ * Smart_Setup TV v8.1.0 — Adapter: WTCH (Clean Lampac Protocol)
  * Fixes: HTTPS-first ordering, full media params & method=link support via LampacClient.
  * Strict ES5.
  */
@@ -6583,7 +6583,7 @@
 // ==================== MODULE: src/adapters/skaz.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: Skaz.tv (Multi-Server Lampac Pool + relayLink.fv)
+ * Smart_Setup TV v8.1.0 — Adapter: Skaz.tv (Multi-Server Lampac Pool + relayLink.fv)
  * Fixes in v8.1.0:
  *  - HTTPS CF mirrors first on HTTPS Lampa (prevents Mixed Content & sequential 7-mirror timeout > 12000ms).
  *  - Bounded per-server probe timeouts in LampacClient (max 3200ms per mirror).
@@ -6642,7 +6642,7 @@
 // ==================== MODULE: src/adapters/arkmv.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Adapter: ARKMV (Clean Lampac Protocol)
+ * Smart_Setup TV v8.1.0 — Adapter: ARKMV (Clean Lampac Protocol)
  * Derived from arkmv.ru/vod.js (default host http://hdpoisk.ru:2053 / https://hdpoisk.ru:2053).
  * Stripped of Yandex Metrika tracking.
  * Strict ES5.
@@ -6685,7 +6685,7 @@
 // ==================== MODULE: src/adapters/auth_optional.js ====================
 
 /*
- * BLUE-BUTTON NEXT v8.1.0 — Disabled-by-Default Auth / Custom Host Adapters
+ * Smart_Setup TV v8.1.0 — Disabled-by-Default Auth / Custom Host Adapters
  * Strict ES5. Never embeds third-party private tokens, cookies, or obfuscated keys.
  * Uses canonical AUTH_REQUIRED status when token/host is absent.
  */
@@ -6789,7 +6789,7 @@
 
 // ==================== MODULE: src/adapters/new_sources_2_5.js ====================
 /*
- * BLUE-BUTTON NEXT 2.5.0 — New sources: UAKino API, GPBX (Lampac), Luma Vision (Lampac)
+ * Smart_Setup TV 2.5.0 — New sources: UAKino API, GPBX (Lampac), Luma Vision (Lampac)
  * Strict ES5.
  *
  * What was actually found at the six addresses from the brief (checked 2026-11-29):
@@ -7104,7 +7104,7 @@
     attribution: 'Lampac protocol of gpbx.me/w',
     search: lampacWithUid({
       id: 'gpbx', name: 'GPBX', servers: ['https://gpbx.me'], uidKey: 'gpbx_uid', emailKey: 'gpbx_email',
-      missingMsg: 'GPBX: укажите свой uid в настройках BLUE-BUTTON NEXT'
+      missingMsg: 'GPBX: укажите свой uid в настройках Smart_Setup TV'
     })
   });
 
@@ -7122,7 +7122,7 @@
     attribution: 'Lampac protocol of lumavision.online',
     search: lampacWithUid({
       id: 'lumavision', name: 'Luma Vision', servers: ['https://lumavision.online'], uidKey: 'luma_token',
-      missingMsg: 'Luma Vision: укажите токен устройства в настройках BLUE-BUTTON NEXT'
+      missingMsg: 'Luma Vision: укажите токен устройства в настройках Smart_Setup TV'
     })
   });
 
@@ -7138,7 +7138,7 @@
 // ==================== MODULE: src/discovery/plugin_discovery.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.3.0 FULL — Universal Lampa Source Scanner (3-Level Compatibility A / B / C)
+ * Smart_Setup TV 2.3.0 FULL — Universal Lampa Source Scanner (3-Level Compatibility A / B / C)
  * Strict ES5.
  * Safely inspects ALL available Lampa mechanisms WITHOUT executing arbitrary code of unknown plugins,
  * WITHOUT reading other plugins' tokens/cookies, and WITHOUT disabling Lampa protections:
@@ -7571,7 +7571,7 @@
 // ==================== MODULE: src/discovery/plugin_connector.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.3.0 FULL — Safe Level-A Plugin Connector
+ * Smart_Setup TV 2.3.0 FULL — Safe Level-A Plugin Connector
  * Strict ES5. Connects ONLY verified Level A (directly compatible) installed Lampa plugins via BB.AdapterAPI.
  * Prevents duplicate adapter registration, never executes unknown code, never mutates originals.
  */
@@ -7744,7 +7744,7 @@
 
 // ==================== MODULE: src/discovery/installed_sources.js ====================
 /*
- * BLUE-BUTTON NEXT 2.6.0 — Automatic use of online plugins the user already installed in Lampa
+ * Smart_Setup TV 2.6.0 — Automatic use of online plugins the user already installed in Lampa
  * Strict ES5.
  *
  * Research summary (lampa-source @5012c2a, real plugin scripts fetched 2026-11-29):
@@ -7761,7 +7761,7 @@
  *    (GPBX, Luma Vision, Z01, Smotret24, WTCH, Skaz, Showy, Lumio...). Their scripts contain the
  *    server address (Defined.localhost / hostkey / NEXUS_HOST) and often a server-issued token
  *    (`var token = '...'`), and they identify the device with Lampa.Storage 'lampac_unic_id'
- *    / 'account_email' / 'kit_aesgcmkey'. With these, BLUE-BUTTON NEXT talks to the SAME server
+ *    / 'account_email' / 'kit_aesgcmkey'. With these, Smart_Setup TV talks to the SAME server
  *    with its own complete Lampac crawler (core/lampac_client.js) and gets the real results.
  *
  * Therefore this module:
@@ -7933,7 +7933,7 @@
     }
     if (SELF_RE.test(t.slice(0, 2000)) && /BB8/.test(t)) {
       d.family = 'self';
-      d.reason = 'Это BLUE-BUTTON NEXT';
+      d.reason = 'Это Smart_Setup TV';
       return d;
     }
 
@@ -8241,7 +8241,7 @@
 
 // ==================== MODULE: src/discovery/plugin_harvest.js ====================
 /*
- * BLUE-BUTTON NEXT 2.9.1 — Harvest results of installed online plugins into the common list
+ * Smart_Setup TV 2.9.1 — Harvest results of installed online plugins into the common list
  * Strict ES5.
  *
  * Approved by the owner on 2026-11-29 ("собрать их результаты в общий список"): the code of
@@ -8349,7 +8349,7 @@
     lampacForce: null, // { movieId, bal } while one Lampac window starts
     summary: {},       // pluginId -> { name, items, windows, notes: [] }
     skipped: [],
-    card: null,        // 2.8.5: { render, movie } of the film card BLUE-BUTTON was opened from
+    card: null,        // 2.8.5: { render, movie } of the film card Smart_Setup TV was opened from
     log: []
   };
 
@@ -8446,7 +8446,7 @@
   }
 
   // ------------------------------------------------------------------ card buttons (2.8.5)
-  // The film card the user came from (set by the BLUE-BUTTON button on that card).
+  // The film card the user came from (set by the Smart_Setup TV button on that card).
   function setCardContext(render, movie) {
     state.card = { render: render, movie: movie || null, probedFor: null, found: [] };
   }
@@ -8622,7 +8622,7 @@
 
   // ------------------------------------------------------------------ storage guard
   // Keys the hidden windows change are put back when a search ends, again 1.5 s after any late
-  // write while BLUE-BUTTON is on screen, and finally when the windows are destroyed.
+  // write while Smart_Setup TV is on screen, and finally when the windows are destroyed.
   function ensureGuard() {
     if (state.guard) return;
     var S = L().Storage;
@@ -9910,7 +9910,7 @@
 // ==================== MODULE: src/discovery/manual_sources.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.2.0 FULL — Manual External Source Loader & 7-Step Verifier
+ * Smart_Setup TV 2.2.0 FULL — Manual External Source Loader & 7-Step Verifier
  * Strict ES5.
  * Validates user-supplied JS adapter modules before registration:
  *   Step 1: URL validation (HTTPS/HTTP, no javascript:/data:, no DRM/CAPTCHA/paywall bypass)
@@ -10012,7 +10012,7 @@
         typeof adapterObj.searchMovie === 'function' ||
         typeof adapterObj.searchSeries === 'function';
       if (!hasApi) {
-        return { ok: false, error: 'Адаптер несовместим с API BLUE-BUTTON NEXT (нет search/searchMovie/searchSeries)' };
+        return { ok: false, error: 'Адаптер несовместим с API Smart_Setup TV (нет search/searchMovie/searchSeries)' };
       }
       return { ok: true, adapterObj: adapterObj };
     } catch (ex) {
@@ -10075,7 +10075,7 @@
         onDone(report);
         return;
       }
-      report.steps['4_api_compat'] = { ok: true, detail: 'Совместим с единым API адаптеров BLUE-BUTTON NEXT' };
+      report.steps['4_api_compat'] = { ok: true, detail: 'Совместим с единым API адаптеров Smart_Setup TV' };
 
       var adapterId = makeManualId(name, url);
       var rawObj = inst.adapterObj;
@@ -10208,7 +10208,7 @@
 // ==================== MODULE: src/discovery/source_verifier.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.3.0 FULL — Queued Real Source Compatibility Verifier
+ * Smart_Setup TV 2.3.0 FULL — Queued Real Source Compatibility Verifier
  * Strict ES5.
  * Runs separate real verification tests per adapter using a concurrency-limited queue (maxConcurrency = 2)
  * and per-source timeouts so heavy checks never flood Lampa or servers:
@@ -10417,7 +10417,7 @@
 // ==================== MODULE: src/diagnostics/diagnostics.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.2.0 FULL — Deep Sanitized Hybrid Diagnostics Module
+ * Smart_Setup TV 2.2.0 FULL — Deep Sanitized Hybrid Diagnostics Module
  * Strict ES5.
  * Reports:
  *   1. Current Source Mode (hybrid / builtin / installed) & Discovered Lampa Plugins catalog
@@ -10482,7 +10482,7 @@
     var lines = [];
     var mode = BB.SourceManager && BB.SourceManager.getSourceMode ? BB.SourceManager.getSourceMode() : 'hybrid';
     lines.push('============================================================');
-    lines.push('BLUE-BUTTON NEXT v' + BB.VERSION + ' — HYBRID DIAGNOSTIC REPORT');
+    lines.push('Smart_Setup TV v' + BB.VERSION + ' — HYBRID DIAGNOSTIC REPORT');
     lines.push('Generated: ' + new Date().toISOString());
     lines.push('Source Mode: ' + mode.toUpperCase() + ' | Secrets Redaction: ENABLED');
     lines.push('Page Protocol: ' + BB.Utils.preferredProtocol());
@@ -10617,7 +10617,7 @@
           ' | url=' + lastPlayerEvent.url);
       }
     } else {
-      lines.push('No search session executed yet. Open a movie/series card and press BLUE-BUTTON NEXT.');
+      lines.push('No search session executed yet. Open a movie/series card and press Smart_Setup TV.');
     }
 
     return lines.join('\n');
@@ -10668,7 +10668,7 @@
     });
 
     root.Lampa.Modal.open({
-      title: 'BLUE-BUTTON NEXT v' + BB.VERSION + ' — Подробная диагностика',
+      title: 'Smart_Setup TV v' + BB.VERSION + ' — Подробная диагностика',
       html: html,
       size: 'large',
       onBack: function () {
@@ -10691,7 +10691,7 @@
 // ==================== MODULE: src/ui/logo_asset.js ====================
 
 /*
- * BLUE-BUTTON NEXT v9.0.1 — Embedded Transparent ANDRPROD Logo Asset
+ * Smart_Setup TV v9.0.1 — Embedded Transparent ANDRPROD Logo Asset
  * Strict ES5. Offline data URI derived verbatim from user-provided ANDRPROD logo.
  */
 (function (root) {
@@ -10704,7 +10704,7 @@
 
 // ==================== MODULE: src/ui/support_asset.js ====================
 /*
- * BLUE-BUTTON NEXT 2.8.4 — "Поддержать автора": the author's QR code (assets/support_qr.png),
+ * Smart_Setup TV 2.8.4 — "Поддержать автора": the author's QR code (assets/support_qr.png),
  * embedded so it opens without network. Rebuild with: node tools/embed_support_qr.js
  */
 (function (root) {
@@ -10718,7 +10718,7 @@
 // ==================== MODULE: src/ui/ui.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.0 FULL — Cinema Backdrop, Classic bb5 UI, Strict Series S/E Filtering,
+ * Smart_Setup TV 2.0 FULL — Cinema Backdrop, Classic bb5 UI, Strict Series S/E Filtering,
  * Full RU/UK Localization & Premium Settings/Proxy/Info Modal.
  * Strict ES5.
  */
@@ -11794,7 +11794,7 @@
         loaderEl.removeClass('bb5-loader--fade').show().html(
           '<div class="bb5-loader__box">' +
             (logoSrc ? '<img class="bb5-loader__logo" src="' + logoSrc + '" alt="ANDRPROD"/>' : '') +
-            '<div class="bb5-loader__sub">BLUE-BUTTON NEXT</div>' +
+            '<div class="bb5-loader__sub">Smart_Setup TV</div>' +
             '<div class="bb5-loader__movie">' + title + (year ? ' (' + year + ')' : '') + '</div>' +
             '<div class="bb5-loader__track"><div class="bb5-loader__bar"></div><div class="bb5-loader__shine"></div></div>' +
             '<div class="bb5-loader__stat"></div>' +
@@ -11950,7 +11950,7 @@
     }
 
     function renderHead() {
-      var title = BB.Utils.escapeHtml(card.title || card.name || 'BLUE-BUTTON NEXT');
+      var title = BB.Utils.escapeHtml(card.title || card.name || 'Smart_Setup TV');
       var year = BB.Utils.extractYear(card);
       var isSerial = session ? session.query.isSerial : (BB.Utils.detectMediaType(card) === 'tv');
       var poster = posterUrl();
@@ -11964,7 +11964,7 @@
       headEl.attr('class', 'bb5-hero').html(
         (poster ? '<div class="bb5-hero__poster"><img src="' + BB.Utils.escapeHtml(poster) + '" alt="" decoding="async"/></div>' : '') +
         '<div class="bb5-hero__info">' +
-          '<div class="bb5-hero__brand">BLUE-BUTTON NEXT<span>' + BB.Utils.escapeHtml(BB.VERSION) + '</span></div>' +
+          '<div class="bb5-hero__brand">Smart_Setup TV<span>' + BB.Utils.escapeHtml(BB.VERSION) + '</span></div>' +
           '<div class="bb5-hero__title">' + title + '</div>' +
           '<div class="bb5-hero__meta">' + meta + '</div>' +
         '</div>'
@@ -12870,7 +12870,7 @@
     };
   }
 
-  // 2.8.0: short settings window on the BLUE-BUTTON screen: language, sources, network, about.
+  // 2.8.0: short settings window on the Smart_Setup TV screen: language, sources, network, about.
   // The source mode cards are gone (every enabled source always searches).
   function openSettingsModal(onClose) {
     if (!root.Lampa || !root.Lampa.Modal || !root.$) return;
@@ -12936,7 +12936,7 @@
         return r;
       }
       src.append($('<div class="bb5-var-list"></div>')
-        .append(switchRow('use_builtin', ui('Встроенные источники BLUE-BUTTON', 'Вбудовані джерела BLUE-BUTTON'), ui('Lumio, Smotret24, WTCH, Z01, UAKino и др.', 'Lumio, Smotret24, WTCH, Z01, UAKino та ін.')))
+        .append(switchRow('use_builtin', ui('Встроенные источники Smart_Setup TV', 'Вбудовані джерела Smart_Setup TV'), ui('Lumio, Smotret24, WTCH, Z01, UAKino и др.', 'Lumio, Smotret24, WTCH, Z01, UAKino та ін.')))
         .append(switchRow('use_installed', ui('Ваши плагины Lampa', 'Ваші плагіни Lampa') + ' (' + installed + ')', ui('Любые онлайн-плагины, установленные в вашей Lampa', 'Будь-які онлайн-плагіни, встановлені у вашій Lampa'))));
       src.append(row(ui('Включено источников', 'Увімкнено джерел'), on + ' / ' + adapters.length));
       src.append($('<div class="bb5-bar" style="margin:.7em 0 0"></div>')
@@ -12969,10 +12969,10 @@
       wrap.append(net);
 
       var about = card(tr('sec_info'));
-      about.append(row(tr('info_version'), 'BLUE-BUTTON NEXT ' + BB.VERSION));
+      about.append(row(tr('info_version'), 'Smart_Setup TV ' + BB.VERSION));
       about.append($('<div class="bb5-set-note"></div>').text(ui(
-        'Токены, личные серверы и прочие параметры — в настройках Lampa → BLUE-BUTTON NEXT.',
-        'Токени, особисті сервери та інші параметри — у налаштуваннях Lampa → BLUE-BUTTON NEXT.')));
+        'Токены, личные серверы и прочие параметры — в настройках Lampa → Smart_Setup TV.',
+        'Токени, особисті сервери та інші параметри — у налаштуваннях Lampa → Smart_Setup TV.')));
       about.append($('<div class="bb5-bar" style="margin:.7em 0 0"></div>')
         .append(btn(ui('♥ Поддержать автора', '♥ Підтримати автора'), true, goto(function () { openSupportModal(); }))));
       wrap.append(about);
@@ -13016,7 +13016,7 @@
       '</div>'
     );
     if (BB.ASSETS && BB.ASSETS.SUPPORT_QR) wrap.find('.bb5-support__qr').append($('<img alt="QR"/>').attr('src', BB.ASSETS.SUPPORT_QR));
-    wrap.find('.bb5-support__text').text(ui('Спасибо, что пользуетесь BLUE-BUTTON NEXT!', 'Дякуємо, що користуєтеся BLUE-BUTTON NEXT!'));
+    wrap.find('.bb5-support__text').text(ui('Спасибо, что пользуетесь Smart_Setup TV!', 'Дякуємо, що користуєтеся Smart_Setup TV!'));
     wrap.find('.bb5-support__note').text(ui(
       'Наведите камеру телефона на QR-код — откроется страница, где можно поддержать автора.',
       'Наведіть камеру телефона на QR-код — відкриється сторінка, де можна підтримати автора.'));
@@ -13182,10 +13182,10 @@
     sBar.append(bScan).append(bVerify).append(bAdd).append(bManage);
     wrap.append(topCard);
 
-    // 2.6.0: plugins installed in Lampa that BLUE-BUTTON NEXT uses automatically
+    // 2.6.0: plugins installed in Lampa that Smart_Setup TV uses automatically
     if (BB.InstalledSources) {
       var ir = BB.InstalledSources.report();
-      var FAMILY = { ofresh_uakino: 'UAKino / UAFresh (ofresh)', not_video: 'Не онлайн-источник', lampac: 'Lampac-сервер', fx: 'FX / Filmix', uakino: 'UAKino', online_mod: 'Online_Mod', obfuscated: 'Обфусцирован', unknown: 'Неизвестный протокол', unavailable: 'Не скачался', self: 'BLUE-BUTTON NEXT' };
+      var FAMILY = { ofresh_uakino: 'UAKino / UAFresh (ofresh)', not_video: 'Не онлайн-источник', lampac: 'Lampac-сервер', fx: 'FX / Filmix', uakino: 'UAKino', online_mod: 'Online_Mod', obfuscated: 'Обфусцирован', unknown: 'Неизвестный протокол', unavailable: 'Не скачался', self: 'Smart_Setup TV' };
       var instCard = $(
         "<div class=\"bb5-set-card\">" +
           "<div class=\"bb5-set-head\">Установленные онлайн-плагины Lampa (автоподключение)</div>" +
@@ -13376,7 +13376,7 @@
     });
   }
 
-  // 2.8.0: Lampa settings -> BLUE-BUTTON NEXT, split into sections. Removed: the source mode
+  // 2.8.0: Lampa settings -> Smart_Setup TV, split into sections. Removed: the source mode
   // (always all sources), two technical switches (kept on by default), the duplicate button.
   function registerSettings() {
     if (!root.Lampa || !root.Lampa.SettingsApi) return;
@@ -13390,7 +13390,7 @@
 
     api.addComponent({
       component: compId,
-      name: 'BLUE-BUTTON NEXT',
+      name: 'Smart_Setup TV',
       icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9.5"/><path d="M9.7 8.35v7.3a.95.95 0 0 0 1.45.81l5.9-3.65a.95.95 0 0 0 0-1.62l-5.9-3.65a.95.95 0 0 0-1.45.81Z" fill="currentColor" stroke="none"/></svg>'
     });
 
@@ -13406,7 +13406,7 @@
     api.addParam({
       component: compId,
       param: { name: P + 'ui_lang', type: 'select', values: { ru: 'Русский', uk: 'Українська' }, default: 'ru' },
-      field: { name: tr('sec_lang'), description: ui('Язык экрана BLUE-BUTTON', 'Мова екрана BLUE-BUTTON') }
+      field: { name: tr('sec_lang'), description: ui('Язык экрана Smart_Setup TV', 'Мова екрана Smart_Setup TV') }
     });
     api.addParam({
       component: compId,
@@ -13442,7 +13442,7 @@
     api.addParam({
       component: compId,
       param: { name: P + 'use_builtin', type: 'trigger', default: true },
-      field: { name: ui('Встроенные источники BLUE-BUTTON', 'Вбудовані джерела BLUE-BUTTON'), description: ui('Lumio, Smotret24, WTCH, Z01, UAKino и др.', 'Lumio, Smotret24, WTCH, Z01, UAKino та ін.') }
+      field: { name: ui('Встроенные источники Smart_Setup TV', 'Вбудовані джерела Smart_Setup TV'), description: ui('Lumio, Smotret24, WTCH, Z01, UAKino и др.', 'Lumio, Smotret24, WTCH, Z01, UAKino та ін.') }
     });
     api.addParam({
       component: compId,
@@ -13475,7 +13475,7 @@
       field: { name: ui('Запоминать результаты на 20 минут', 'Запам\'ятовувати результати на 20 хвилин'), description: ui('Повторное открытие покажет прошлый список сразу. «Повторить» всё равно ищет заново.', 'Повторне відкриття покаже минулий список одразу. «Повторити» все одно шукає заново.') }
     });
 
-    // Diagnostics stays hidden: the TV-remote combination on the BLUE-BUTTON screen opens it.
+    // Diagnostics stays hidden: the TV-remote combination on the Smart_Setup TV screen opens it.
   }
 
 
@@ -13499,7 +13499,7 @@
         var btn = root.$(
           '<div class="full-start__button selector button--bb3">' +
             BB.BlueIcon.svg() +
-            '<span>BLUE-BUTTON NEXT</span>' +
+            '<span>Smart_Setup TV</span>' +
           '</div>'
         );
 
@@ -13510,7 +13510,7 @@
           }
           root.Lampa.Activity.push({
             url: '',
-            title: movie.title || movie.name || 'BLUE-BUTTON NEXT',
+            title: movie.title || movie.name || 'Smart_Setup TV',
             component: BB.COMPONENT_ID,
             movie: movie,
             page: 1
@@ -13570,7 +13570,7 @@
 // ==================== MODULE: src/engine/quality_probe.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.11.1 — quality of variants whose source does not name it. Strict ES5.
+ * Smart_Setup TV 2.11.1 — quality of variants whose source does not name it. Strict ES5.
  * HDVB, Rutube, VeoVeo, KiNOGRAM, Phantom return no quality field, but their HLS master playlist
  * lists RESOLUTION for every stream (seen live 2026-12-26). Only the playlist text is read, never
  * the video. The link is not kept on the item: such links expire, playback asks for a new one.
@@ -13819,7 +13819,7 @@
     return /^harv_/.test(id) && (UA_ID_RE.test(id) || UA_NAME_RE.test(text(source.sourceName || source.name)));
   }
 
-  // The language of the app itself decides (2.12.4: not the language of the BLUE-BUTTON screen, which may
+  // The language of the app itself decides (2.12.4: not the language of the Smart_Setup TV screen, which may
   // have been set to another one long ago); English first stays only when it was chosen in the settings
   function langs() {
     var set = text(BB.Storage && BB.Storage.get('lang_pref', '')).toLowerCase();
@@ -14593,7 +14593,7 @@
     if (!ctx) return;
     var card = ctx.query && ctx.query.rawCard;
     menu(ui('Источник', 'Джерело'), sourceRows(ctx), card && {
-      title: ui('Все варианты списком', 'Усі варіанти списком'), subtitle: ui('Плеер закроется, откроется экран BLUE-BUTTON', 'Плеєр закриється, відкриється екран BLUE-BUTTON'),
+      title: ui('Все варианты списком', 'Усі варіанти списком'), subtitle: ui('Плеер закроется, откроется экран Smart_Setup TV', 'Плеєр закриється, відкриється екран Smart_Setup TV'),
       run: function () { closePlayer(); BB.MagicPlay.openList(card); }
     });
   }
@@ -14782,9 +14782,9 @@
 
 /*
  * Magic button on the film card: one press -> the film plays
- * Strict ES5. Search (the same as on the BLUE-BUTTON screen) -> MagicPicker -> player.
+ * Strict ES5. Search (the same as on the Smart_Setup TV screen) -> MagicPicker -> player.
  * A variant that gives no link, or whose video does not start, is replaced by the next best one
- * (MAX_TRIES at most). "Back" stops everything; "choose myself" opens the BLUE-BUTTON screen.
+ * (MAX_TRIES at most). "Back" stops everything; "choose myself" opens the Smart_Setup TV screen.
  *
  * It is started only by the small "Watch now" button (setting magic_on); the blue button opens the list.
  * The search goes on while the film plays: PlayerSwitch offers what it finds on the player's panel.
@@ -14830,7 +14830,7 @@
   function flag(key) { var v = BB.Storage.get(key, true); return !(v === false || v === 'false'); }
   function noty(text) { if (L().Noty) L().Noty.show(text); }
 
-  // Progress of an episode: Lampa's own mark (used by the installed plugins too) or BLUE-BUTTON's
+  // Progress of an episode: Lampa's own mark (used by the installed plugins too) or Smart_Setup TV's
   function progressReader(card, query) {
     var T = L().Timeline;
     return function (season, episode) {
@@ -14961,7 +14961,7 @@
     if (r.attempt) {
       r.attempt.dead = true;
       BB.MagicPicker.remember(r.attempt.entry.item, false);
-      if (root.console) console.log('BLUE-BUTTON magic: not started:', describe(r.attempt.entry), '—', why || '');
+      if (root.console) console.log('Smart_Setup TV magic: not started:', describe(r.attempt.entry), '—', why || '');
     }
     var more = r.tries < MAX_TRIES && (candidates(r).length > 0 || !allOver(r));
     var opened = playerOpened();
@@ -15126,11 +15126,11 @@
   }
 
   function openList(card) {
-    L().Activity.push({ url: '', title: card.title || card.name || 'BLUE-BUTTON NEXT', component: BB.COMPONENT_ID, movie: card, page: 1 });
+    L().Activity.push({ url: '', title: card.title || card.name || 'Smart_Setup TV', component: BB.COMPONENT_ID, movie: card, page: 1 });
   }
 
   /* card: the film card; opts: { render (of the card screen), origin (the pressed button),
-     list (open the BLUE-BUTTON screen when nothing starts), inner (Lampa's own player, whatever is set), first + items (a variant chosen in the player) } */
+     list (open the Smart_Setup TV screen when nothing starts), inner (Lampa's own player, whatever is set), first + items (a variant chosen in the player) } */
   function start(card, opts) {
     if (run || !card || !card.id && !card.title && !card.name) return false;
     var o = opts || {};
@@ -15444,7 +15444,7 @@
 // ==================== MODULE: src/index.js ====================
 
 /*
- * BLUE-BUTTON NEXT 2.3.0 FULL — Resilient Bootstrap & Public Entry Point
+ * Smart_Setup TV 2.3.0 FULL — Resilient Bootstrap & Public Entry Point
  * Strict ES5.
  * Recovery guarantees for the primary blue button (.button--bb3):
  *   - Per-step isolated try/catch blocks so a SettingsApi or Manifest quirk NEVER blocks Component.add or attachCardButton.
@@ -15508,7 +15508,7 @@
           root.Lampa.Manifest.plugins.push({
             type: 'video',
             version: BB.VERSION + ' ' + BB.EDITION,
-            name: 'BLUE-BUTTON NEXT',
+            name: 'Smart_Setup TV',
             description: 'Универсальный агрегатор онлайн-источников v' + BB.VERSION + ' (' + BB.EDITION + ') — Universal Source Scanner, Series Logic Engine, Smart 4K Search.',
             component: BB.COMPONENT_ID
           });
