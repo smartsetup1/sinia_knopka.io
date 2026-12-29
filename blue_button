@@ -13406,7 +13406,7 @@
     title(ui('Основное', 'Основне'));
     api.addParam({
       component: compId,
-      param: { name: P + 'ui_lang', type: 'select', values: { ru: 'Русский', uk: 'Українська' }, default: 'ru' },
+      param: { name: P + 'ui_lang', type: 'select', values: { ru: 'Русский', uk: 'Українська' }, default: 'uk' },
       field: { name: tr('sec_lang'), description: ui('Язык экрана Smart_Setup Vision', 'Мова екрана Smart_Setup Vision') }
     });
     api.addParam({
@@ -15466,6 +15466,26 @@
 
   function bootstrap() {
     if (!root.Lampa) return;
+
+    // First install: default Lampa and this plugin to Ukrainian, then refresh once.
+    if (!bootState.uaLanguageApplied) {
+      bootState.uaLanguageApplied = true;
+      try {
+        var uaDefaultKey = BB.STORAGE_PREFIX + 'ua_language_default_v1';
+        if (!root.Lampa.Storage.get(uaDefaultKey, false)) {
+          root.Lampa.Storage.set(uaDefaultKey, true);
+          root.Lampa.Storage.set(BB.STORAGE_PREFIX + 'ui_lang', 'uk');
+          var currentLanguage = String(root.Lampa.Storage.get('language', '') || '').toLowerCase();
+          if (currentLanguage !== 'uk' && currentLanguage !== 'ua') {
+            root.Lampa.Storage.set('language', 'uk');
+            setTimeout(function () {
+              try { if (root.location && typeof root.location.reload === 'function') root.location.reload(); } catch (eReload) {}
+            }, 250);
+            return;
+          }
+        }
+      } catch (eLanguage) {}
+    }
 
     if (!bootState.restored) {
       bootState.restored = true;
